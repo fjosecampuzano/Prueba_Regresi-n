@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-node-20251129171716825PUG">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v3.0.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>Regresión Lineal Simple | Regresión Lineal</title>
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><script src="../libs/exe_math/tex-mml-svg.js"> </script><script src="../libs/exe_effects/exe_effects.js"> </script><script src="../libs/exe_highlighter/exe_highlighter.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<link rel="stylesheet" href="../libs/exe_highlighter/exe_highlighter.css">
+<script src="../idevices/text/text.js"> </script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/default.js"> </script><link rel="stylesheet" href="../theme/content.css">
+</head>
+<body class="exe-export exe-web-site" lang="es">
+<script>document.body.className+=" js"</script><div class="exe-content exe-export pre-js siteNav-hidden"> <nav id="siteNav"> <ul> <li class="current-page-parent"> <a href="../index.html" class="main-node daddy">Introducción</a><ul> <li> <a href="../html/repaso-definiciones.html" class="no-ch">Repaso Definiciones </a>
+</li>
+<li class="active"> <a href="../html/regresion-lineal-simple.html" class="active no-ch">Regresión Lineal Simple</a>
+</li>
+<li> <a href="../html/regresion-lineal-multiple.html" class="no-ch">Regresión Lineal Múltiple </a>
+</li>
+<li> <a href="../html/repaso-modelo.html" class="no-ch">Repaso Modelo</a>
+</li>
+</ul>
+</li>
+</ul></nav><main id="20251129171716825PUG" class="page"> <header id="header-20251129171716825PUG" class="page-header"> <h1 class="package-title">Regresión Lineal</h1>
+<h2 class="page-title">Regresión Lineal Simple</h2></header><div id="page-content-20251129171716825PUG" class="page-content"> <article id="20251129171724144ZWC" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Forma del Modelo</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="20251129171724137RWC" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>En este caso los modelos cuentan con una única variable X y son de la forma:&nbsp;</p>
+<p><br></p>
+<p style="text-align: center;">\(y = \beta_{0} + \beta_{1}X\)</p>
+<p style="text-align: left;">Es decir, la relación entre \(X\) y \(y\) está dada por una línea recta.</p>
+<figure id="figure_imagen_1" class="exe-figure  position-center" style="width: 536px;"><img src="../content/resources/20251129171724137RWC/linea_recta.jpg" width="536" height="357" alt="Gráfico de puntos de datos (X,y) y una línea recta que modela a los datos. " id="imagen_1" class="imagen_1"></figure>
+<p style="text-align: left;"><br></p>
+<p><audio controls="controls" src="../content/resources/20251129171724137RWC/1764966579790lpkvrudyagi.webm"><a href="../content/resources/20251129171724137RWC/1764966579790lpkvrudyagi.webm">1764966579790lpkvrudyagi.webm</a></audio></p><p class="clearfix"></p></div>
+            </div></div></div></div>
+<div id="20251129201743749GRT" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>En Python se hace uso de la librería SciKit-Learn para implementar métodos de aprendizaje automático.&nbsp;</p>
+<p><img src="../content/resources/20251129201743749GRT/0_XsOP0s6jQhK-htID.jpg" width="304" height="176" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p>Se recomienda revisar la documentación de la librería todo el tiempo, la cual puede encontrar dando clic en <a href="https://scikit-learn.org/stable/user_guide.html" title="Documentación SciKit Learn " target="_blank" id="link_0" rel="noopener">este enlace.</a></p>
+<p><br></p>
+<p><audio controls="controls" src="../content/resources/20251129201743749GRT/176496668478725scsyir2w2.webm"><a href="../content/resources/20251129201743749GRT/176496668478725scsyir2w2.webm">176496668478725scsyir2w2.webm</a></audio></p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article><article id="202511291945031870T7" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Ejemplo</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="202511291945031835PM" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La obtención de celulosa a partir de subproductos agroindustriales como la cascarilla de café, requiere de un proceso de blanqueamiento de la materia prima. El desempeño de este proceso puede hacerse midiendo un índice blancura (WI, por sus siglas en inglés) con métodos como la colorimetría, pero se quiere establecer si es posible determinar ese valor de colorimetría a partir de una medición hecha con fotografía.&nbsp;</p>
+<p>Se cuenta con set de datos, donde \(X\) es el índice blancura medido con fotografía, y \(y \) el índice de blancura medido con colorimetría.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/202511291945031835PM/1764966798154vdbn7adf1re.webm"><a href="../content/resources/202511291945031835PM/1764966798154vdbn7adf1re.webm">1764966798154vdbn7adf1re.webm</a></audio></p>
+<table border="1" height="5" class="exe-table" style="width: 34.5941%; height: 692.8px; border-color: #169179; border-style: solid;">
+<tbody>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px;">Número de fila</td>
+<td height="19" width="83" style="height: 53.2875px; width: 37.6269%;">\(X\)</td>
+<td width="83" style="width: 37.6269%; height: 53.2875px;">\(y\)</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">0</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">96.6272163</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">88.1467768</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">1</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">95.5096091</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">86.4764095</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">2</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">92.9721342</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">83.6425644</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">3</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">88.2576184</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">79.1465447</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">4</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">84.1778921</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">75.3283199</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">5</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">81.3735438</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">72.6152488</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">6</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">75.7362208</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">67.5145971</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">7</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">71.3261567</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">63.1774553</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">8</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">66.1694474</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">59.6238944</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">9</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">64.2579825</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">58.6277122</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">10</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">61.4245771</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">56.2072335</td>
+</tr>
+<tr style="height: 53.35px;">
+<td style="width: 24.7545%; height: 53.35px; text-align: center;">11</td>
+<td height="19" align="right" style="height: 53.35px; width: 37.6269%;">59.2643026</td>
+<td align="right" style="width: 37.6269%; height: 53.35px;">53.8395559</td>
+</tr>
+</tbody>
+</table>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div></div>
+<div id="2025112920030746318F" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Ahora, implementemos un código en Python para encontrar un modelo de Regresión Simple para los datos de antes.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/1764966952060u6yqq5btegt.webm"><a href="../content/resources/2025112920030746318F/1764966952060u6yqq5btegt.webm">1764966952060u6yqq5btegt.webm</a></audio></p>
+<div class="exe-fx exe-accordion">
+<h2>Carga de datos</h2>
+<p>Lo primero es cargar los datos con ayuda de la librería Pandas. Suponiendo que los datos se encuentran en la misma carpeta en un archivo llamado <span style="font-family: terminal, monaco, monospace;">"data_validación.xlsx".</span></p>
+<p><span style="font-family: terminal, monaco, monospace;"><audio controls="controls" src="../content/resources/2025112920030746318F/17649670138573zvlysvbr6i.webm"><a href="../content/resources/2025112920030746318F/17649670138573zvlysvbr6i.webm">17649670138573zvlysvbr6i.webm</a></audio></span></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>import pandas as pd 
+
+data = pd.read_excel("data_validación.xlsx")
+
+X = data[['X']]
+
+y = data['Y]</code></pre>
+</div>
+</div>
+<h2>Generación del modelo&nbsp;</h2>
+<p>Seguidamente, debemos crear y ajustar el modelo con ayuda de la librería SciKit_learn</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/1764967046133lundufc26h.webm"><a href="../content/resources/2025112920030746318F/1764967046133lundufc26h.webm">1764967046133lundufc26h.webm</a></audio></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>from sklearn.linear_model import LinearRegression
+
+modelo = LinearRegression(fit_intercept=True) # se crea un objeto de la clase LinearRegression 
+modelo.fit(X,y) # luego se ajusta el objeto con el método fit() a los datos de interés</code></pre>
+</div>
+</div>
+<h2>Coeficientes del modelo&nbsp;</h2>
+<p>Los coeficientes del modelo son atributos del objeto "modelo" creado, \(\beta_{0}\) está en el atributo intercept_ y \(\beta_{1}\) en el atributo coef_</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/1764967088210qp09ssb2p1.webm"><a href="../content/resources/2025112920030746318F/1764967088210qp09ssb2p1.webm">1764967088210qp09ssb2p1.webm</a></audio></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>beta0 = modelo.intercept_ 
+beta1 = modelo.coef_
+
+x_plot = np.linspace(58,97,20) #rango de datos de un X para probar
+
+y_plot = beta0 + beta1*x_plot #valor de y predichos por el modelo para los x_plot</code></pre>
+</div>
+</div>
+<h2>Gráfica del modelo&nbsp;</h2>
+<p>En el caso de un modelo de regresión lineal simple, es posible graficar el modelo, el cual tiene la forma de una línea recta. Grafiquemos los datos x_plot y y_plot generados antes, contra los datos originales.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/17649671543247te6k4nfwjm.webm"><a href="../content/resources/2025112920030746318F/17649671543247te6k4nfwjm.webm">17649671543247te6k4nfwjm.webm</a></audio></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>import matplotlib.pyplot as plt 
+
+fig, ax = plt.subplots()
+
+ax.plot(x_plot,y_plot,c='k',lw=2, label="Modelo")
+ax.scatter(X,y,c=[245/255, 149/255, 39/255],label="Datos reales")
+
+ax.set_ylabel("WI (Colorimetría)",fontname = "Arial",fontsize=12)
+ax.set_xlabel("WI (Fotografía)", fontname="Arial",fontsize=12)
+
+plt.xticks(fontfamily = "Arial",fontsize=12)
+plt.yticks(fontfamily = "Arial",fontsize=12)
+ax.legend(prop={'family':"Arial", 'size':10},loc=(0.1,0.7),fontsize=12)</code></pre>
+</div>
+</div>
+<p><img src="../content/resources/2025112920030746318F/modelo_WI.jpg" width="566" height="377" alt="Dispersión de puntos de datos reales de WI(Colorimetría) contra WI (fotografía) y línea recta modelada." style="display: block; margin-left: auto; margin-right: auto;">Vemos que el modelo (línea negra) describe en este caso, muy bien, la relación que tienen el índice de blancura medido con fotografía y medido con colorimetría. Sin embargo, qué tan bien se desempeña un modelo requiere de métricas usadas apropiadamente para este fin.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/176496720771302taibpku5m.webm"><a href="../content/resources/2025112920030746318F/176496720771302taibpku5m.webm">176496720771302taibpku5m.webm</a></audio></p>
+</div>
+<h2><br></h2><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article>
+</div></main><div class="nav-buttons"> <a href="../html/repaso-definiciones.html" title="Anterior" class="nav-button nav-button-left"> <span>Anterior</span></a><a href="../html/regresion-lineal-multiple.html" title="Siguiente" class="nav-button nav-button-right"> <span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">creative commons: attribution - share alike 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(nueva ventana)</span></span></a></p>
+</body>
+</html>

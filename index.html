@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-index">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v3.0.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>Regresión Lineal</title>
+<meta name="description" content="Tutorial">
+<script>document.querySelector("html").classList.add("js");</script><script src="libs/jquery/jquery.min.js"> </script><script src="libs/common_i18n.js"> </script><script src="libs/common.js"> </script><script src="libs/exe_export.js"> </script><script src="libs/bootstrap/bootstrap.bundle.min.js"> </script><script src="libs/exe_lightbox/exe_lightbox.js"> </script><script src="libs/exe_tooltips/exe_tooltips.js"> </script><script src="libs/exe_effects/exe_effects.js"> </script><script src="libs/exe_math/tex-mml-svg.js"> </script><link rel="stylesheet" href="libs/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="libs/exe_lightbox/exe_lightbox.css">
+<link rel="stylesheet" href="libs/exe_effects/exe_effects.css">
+<script src="idevices/text/text.js"> </script><link rel="stylesheet" href="idevices/text/text.css">
+<link rel="stylesheet" href="content/css/base.css">
+<script src="theme/default.js"> </script><link rel="stylesheet" href="theme/content.css">
+</head>
+<body class="exe-export exe-web-site" lang="es">
+<script>document.body.className+=" js"</script><div class="exe-content exe-export pre-js siteNav-hidden"> <nav id="siteNav"> <ul> <li class="active"> <a href="index.html" class="active main-node daddy">Introducción</a><ul> <li> <a href="html/repaso-definiciones.html" class="no-ch">Repaso Definiciones </a>
+</li>
+<li> <a href="html/regresion-lineal-simple.html" class="no-ch">Regresión Lineal Simple</a>
+</li>
+<li> <a href="html/regresion-lineal-multiple.html" class="no-ch">Regresión Lineal Múltiple </a>
+</li>
+<li> <a href="html/repaso-modelo.html" class="no-ch">Repaso Modelo</a>
+</li>
+</ul>
+</li>
+</ul></nav><main id="20251124181334NQMHUF" class="page"> <header id="header-20251124181334NQMHUF" class="page-header"> <h1 class="package-title">Regresión Lineal</h1>
+<h2 class="page-title">Introducción</h2></header><div id="page-content-20251124181334NQMHUF" class="page-content"> <article id="20251127102013454U3R" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Definiciones</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="202511271837590810T6" class="idevice_node text" data-idevice-path="idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Los métodos de <strong>Regresión</strong> están clasificados dentro de los métodos de Aprendizaje Automático <a title="Aprendizaje Automático Supervisado " class="exe-tooltip definition-tt green-tt rounded-tt shadowed-tt" rel="lightbox" href="#t2bce1a42-343b-0f17-10cf-28f9b0ad4936" id="link2bce1a42-343b-0f17-10cf-28f9b0ad4936">Supervisado</a>.</p>
+<p>Estos métodos buscan explicar o predecir una variable a partir de otra u otras variables encontrando relaciones matemáticas lineales.&nbsp;</p>
+<p><audio controls="controls" src="content/resources/202511271837590810T6/1764456954166me9n9q4l64a.webm"><a href="content/resources/202511271837590810T6/1764456954166me9n9q4l64a.webm">1764456954166me9n9q4l64a.webm</a></audio></p>
+<div id="t2bce1a42-343b-0f17-10cf-28f9b0ad4936" class="exe-dialog-text js-hidden">El término supervisado hace referencia a que el modelo hace uso de un <i>set</i> de datos conociendo la correspondencia de estos con la variable que se desea predecir o describir</div><p class="clearfix"></p></div>
+            </div></div></div></div>
+<div id="20251129161833734KCK" class="idevice_node text" data-idevice-path="idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Para la adecuada comprensión de este recurso, se requiere inicialmente establecer algunas definiciones:</p>
+<p><audio controls="controls" src="content/resources/20251129161833734KCK/1764457054156fbppaqzdvr5.webm"><a href="content/resources/20251129161833734KCK/1764457054156fbppaqzdvr5.webm">1764457054156fbppaqzdvr5.webm</a></audio></p>
+<div class="exe-fx exe-carousel">
+<h2>Variable independiente&nbsp;</h2>
+<p>Es la variable o variables que serán usadas para describir, explicar o predecir a la variable dependiente. Otros términos usados son: Variable X, <em>features,&nbsp;</em>regresor o descriptor.&nbsp;</p>
+<p><audio controls="controls" src="content/resources/20251129161833734KCK/1764457183619p8xo2id9lu.webm"><a href="content/resources/20251129161833734KCK/1764457183619p8xo2id9lu.webm">1764457183619p8xo2id9lu.webm</a></audio></p>
+<h2>Variable dependiente&nbsp;</h2>
+<p>Es la variable que será predicha o explicada por medio del modelo de regresión a partir de las variables independientes. Otros términos usados son: Variable y, variable predicha, <em>target</em>, variable respuesta o salida.&nbsp;</p>
+<p><audio controls="controls" src="content/resources/20251129161833734KCK/1764460915464ul97o0qfsj.webm"><a href="content/resources/20251129161833734KCK/1764460915464ul97o0qfsj.webm">1764460915464ul97o0qfsj.webm</a></audio></p>
+<h2>Coeficientes del modelo&nbsp;</h2>
+<p>Son los valores numéricos que acompañan la variable independiente en el modelo. También se conocen como los pesos de cada término del modelo. Generalmente se denotan con la letra \(\beta\)</p>
+<p>Por ejemplo, un modelo podría ser algo como: \(y = \beta_{0} + \beta_{1}X_{1} + \beta_{2}X_{2}\)</p>
+<p><audio controls="controls" src="content/resources/20251129161833734KCK/176446110759852364pcznqa.webm"><a href="content/resources/20251129161833734KCK/176446110759852364pcznqa.webm">176446110759852364pcznqa.webm</a></audio></p>
+<h2><em>Record</em></h2>
+<p>En datos estructurados en tablas (DataFrames) un<em> record</em>, corresponde a una fila. Son los valores de las variables dependientes e independiente, de un caso específico.&nbsp;</p>
+<p><audio controls="controls" src="content/resources/20251129161833734KCK/1764461141702nk07049jcw.webm"><a href="content/resources/20251129161833734KCK/1764461141702nk07049jcw.webm">1764461141702nk07049jcw.webm</a></audio></p>
+<p><img src="content/resources/20251129161833734KCK/Record.jpg" title="Record en datos estructurados" width="443" height="302" alt="Ejemplo de lo que es un record en una tabla de datos estructurados, correspondiente a una fila de la tabla. " style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2>Residuos&nbsp;</h2>
+<p>Son el resultado de la diferencia entre el valor de la variable independiente predicha y la variable independiente real.&nbsp;</p>
+<p style="text-align: center;">\(Rediduos = y_{real} - y_{predichos}\)</p>
+<p style="text-align: left;"><audio controls="controls" src="content/resources/20251129161833734KCK/17644611736242mdixggx7vb.webm"><a href="content/resources/20251129161833734KCK/17644611736242mdixggx7vb.webm">17644611736242mdixggx7vb.webm</a></audio></p>
+</div>
+<h2><br></h2>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article>
+</div></main><div class="nav-buttons"> <span class="nav-button nav-button-left" aria-hidden="true"> <span>Anterior</span></span><a href="html/repaso-definiciones.html" title="Siguiente" class="nav-button nav-button-right"> <span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">creative commons: attribution - share alike 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(nueva ventana)</span></span></a></p>
+</body>
+</html>
